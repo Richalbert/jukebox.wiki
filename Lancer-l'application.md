@@ -1,5 +1,5 @@
 * environnement correctement configure : VSCodium
-* lancer le baskend : Flask
+* lancer le backend : Flask
 * lancer le frontend : React 
 
 

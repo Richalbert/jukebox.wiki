@@ -28,16 +28,17 @@ Ressources pour Apprendre Flask et React
 
 ### Flask
 
-* Documentation Officielle de Flask
-* Flask Mega-Tutorial
-* Real Python Flask Tutorials
+* [Documentation Officielle de Flask](https://flask.palletsprojects.com/en/3.0.x/)
+* [Tuto Flask](https://flask.palletsprojects.com/en/3.0.x/tutorial/)
+* [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) en video yt
+* [Real Python Flask Tutorials](https://realpython.com/tutorials/flask/) des exemples
 
 ### React
 
-* Documentation Officielle de React
-* Tutoriel Officiel de React
+* [Documentation Officielle de React](https://react.dev/learn)
+* [Tutoriel Officiel de React](https://react.dev/learn/tutorial-tic-tac-toe)
 * [React for Beginners](https://reactforbeginners.com/)
-* FreeCodeCamp React Course
+* [FreeCodeCamp React Course](https://www.freecodecamp.org/news/free-react-course-2022/)
 
 
 

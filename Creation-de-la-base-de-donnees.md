@@ -6,6 +6,8 @@
 
 ### La configuration des variables d'environnements pour que Flask puisse trouver l'application
 
+
+A la racine du projet 
 ```
 $env:FLASK_APP="backend.app"
 $env:FLASK_ENV="development"

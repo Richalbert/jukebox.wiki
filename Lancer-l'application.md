@@ -24,6 +24,14 @@
 
 
 
+```
+cd backend
+python app.py
+```
+
+
+
+
 > Creer la base de donnees
 
 > - `flask shell`
